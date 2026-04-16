@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>XOXO GOSSIP GIRL</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <h1>XOXO GOSSIP GIRL
+      </h1>
+      <p>
+        Meet people through interests, not identity.
+        Start anonymous. Continue only if both want to.
+      </p>
+    </header>
+
+    <section class="card profile-section">
+      <h2>Create Your Anonymous Profile</h2>
+
+      <div class="form-group">
+        <label for="username">Anonymous Username</label>
+        <input type="text" id="username" placeholder="e.g. moonwriter27" />
+      </div>
+
+      <div class="form-group">
+        <label for="age">Age</label>
+        <input type="number" id="age" placeholder="Enter your age" />
+      </div>
+
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender">
+          <option value="">Select gender</option>
+          <option value="Woman">Woman</option>
+          <option value="Man">Man</option>
+          <option value="Non-binary">Non-binary</option>
+          <option value="Prefer not to say">Prefer not to say</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label for="interests">Interests</label>
+        <input
+          type="text"
+          id="interests"
+          placeholder="e.g. music, films, books, coding"
+        />
+      </div>
+
+      <button id="matchBtn">Find Match</button>
+    </section>
+
+    <section class="card match-section hidden" id="matchSection">
+      <h2>Your Anonymous Match</h2>
+      <div class="match-card">
+        <p><strong>Username:</strong> <span id="matchName"></span></p>
+        <p><strong>Age:</strong> <span id="matchAge"></span></p>
+        <p><strong>Gender:</strong> <span id="matchGender"></span></p>
+        <p><strong>Interests:</strong> <span id="matchInterests"></span></p>
+      </div>
+    </section>
+
+    <section class="card chat-section hidden" id="chatSection">
+      <h2>Anonymous Chat</h2>
+
+      <div class="chat-box" id="chatBox">
+        <div class="message other">Hey, nice to meet you anonymously.</div>
+      </div>
+
+      <div class="chat-input-area">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Type your message..."
+        />
+        <button id="sendBtn">Send</button>
+      </div>
+
+      <div class="action-buttons">
+        <button id="continueBtn" class="secondary-btn">Continue Connection</button>
+        <button id="disconnectBtn" class="danger-btn">Disconnect</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
